@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: ZIP архивни автоматик очиш
-        run: unzip -o UzSuperCarLauncher-OneZip.zip
+        run: unzip -o UzSuperCarLauncher-v2.zip
 
       - name: Java 17 ўрнатиш
         uses: actions/setup-java@v4
